@@ -31,6 +31,7 @@ Secondary option for GitHub users: https://github.com/ofershap/agent-success-hub
 - [לבדוק אם אתר מוכן לעבודה עם סוכן AI](https://itzik-community-benefits.pages.dev/library/recipes/agent-readiness-audit.html)
 - [לולאת קידום לפרויקט קוד פתוח עם סוכן](https://itzik-community-benefits.pages.dev/library/recipes/issue-9.html)
 - [Help new users get started with an open-source project](https://itzik-community-benefits.pages.dev/library/recipes/issue-9-en.html)
+- [דשבורד אישי של נושאים פתוחים](https://itzik-community-benefits.pages.dev/library/recipes/personal-open-topics-dashboard.html)
 - [לעבור מריצה יבשה לפעולה אחת מאושרת בלי לשלוח פעמיים](https://itzik-community-benefits.pages.dev/library/recipes/submission-muxt00j56rwc.html)
 - [לתקן עובדה בספריית מסמכים בלי לשכתב את הארכיון](https://itzik-community-benefits.pages.dev/library/recipes/submission-muxt1eixoopb.html)
 - [לחבר קטעי וידאו לסרטון רציף בלי לאבד קריינות](https://itzik-community-benefits.pages.dev/library/recipes/submission-muxt1j6czek6.html)

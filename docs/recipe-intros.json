@@ -326,5 +326,16 @@
     "en_prepare": "What to build, the audience, success criteria and approved source material.",
     "en_tools": "An agent with search, a preview environment, browser and screenshots.",
     "topic": "עיצוב ובדיקות"
+  },
+  "personal-open-topics-dashboard": {
+    "title": "דשבורד אישי של נושאים פתוחים",
+    "description": "מרכזים נושאים מפוזרים בדף פרטי, עם מקור, סטטוס, צעד הבא ואחראי לכל נושא.",
+    "prepare": "תחומי העבודה, המקורות שמותר לקרוא, קהל הדף ותדירות העדכון הרצויה.",
+    "tools": "סוכן עם יכולת לבנות דף פרטי; מקורות מידע מחוברים רק בהרשאה. בלי חיבורים אפשר להזין מידע ידנית.",
+    "en_title": "A personal dashboard for open topics",
+    "en_description": "Organize open topics in one private page with a source, status, next step and owner.",
+    "en_prepare": "Work categories, permitted information sources, page audience and update schedule.",
+    "en_tools": "An agent that can build a private page; authorized source connections or manual updates.",
+    "topic": "ניהול"
   }
 }
